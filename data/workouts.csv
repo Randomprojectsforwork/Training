@@ -1,0 +1,12 @@
+workout_id,name,category,format,rounds,time_cap_min,scaling_of,benchmark_target,description,source,notes
+murph,Murph,benchmark,for_time,1,,,sub 50 min,"1mi run, then 100 pullups / 200 pushups / 300 air squats (usually partitioned as 20 rounds of 5/10/15), then 1mi run. 20lb vest/plate carrier.",Standards tab,Hero WOD
+murph-mod-vest-walk,Modified Murph (vest walk),scaled,for_time,1,,murph,,"Walk (not run) with weighted vest, then several rounds of pullups / pushups / air squats, then walk. Easier scaling of Murph Evan has been doing recently.",Evan,scaling_of Murph
+helen,Helen,benchmark,rounds_for_time,3,,,sub 10 min w/ 45lb KB,"3 rounds: 400m run, 21 KB swings @53, 12 pullups.",Standards tab,Benchmark WOD
+wod-a,Scaled WOD A,scaled,amrap,,,,,"Rounds of: 30 cal bike, 20 KB swings @45-60.",Standards tab,Scaled for Murph/Helen prep
+wod-b,Scaled WOD B,scaled,amrap,,,,,"Rounds of: 400m treadmill, 10 pullups, 20 pushups, 30 air squats.",Standards tab,
+wod-c,Scaled WOD C,scaled,amrap,,,,,"Rounds of: 30 cal bike, 5 box jumps, 10 pullups, 20 KB swings, 30 pushups.",Standards tab,
+wod-d,Scaled WOD D,scaled,amrap,,,,,"Rounds of: 5 pullups, 10 pushups, 15 air squats (Murph partition unit).",Standards tab,
+wod-e,Scaled WOD E,scaled,amrap,,,,,"Rounds of: 5 trap bar jump shrug @185, 5 push press, 5 pullups, 20 SA KB swing.",Standards tab,
+wod-f,Scaled WOD F,scaled,amrap,,,,,"Rounds of: 20 KB snatches @45, 10 pullups.",Standards tab,
+wod-g,Scaled WOD G,scaled,chipper,1,,,,"Chipper for time: 400m run, 20 push press, 400m run, 30 pullups, 400m run, 40 pushups, 400m run, 50 air squats.",Standards tab,
+wod-h,Scaled WOD H,scaled,chipper,1,,,,"Chipper for time: 30 pullups, 40 KB snatch @45, 50 pushups, 60 air squats.",Standards tab,

@@ -1,0 +1,7 @@
+goal_id,title,goal_group,movement,exercise_id,metric,target_value,direction,target_date,status,notes
+dl-1rm,Deadlift ~435 (6@365),Deadlift,,,est_1rm,435,>=,,active,Standards tab implied max
+bench-1rm,Bench ~345 (8@275),Bench,Bench Press,,est_1rm,345,>=,,active,Standards tab implied max
+squat-1rm,Squat ~395 (8@315),Squat,Competition Squat,,est_1rm,395,>=,,active,Standards tab implied max
+pullups-8x45,8 Pull-ups @ +45lb,UB Pull,Vertical Pull,,load,45,>=,,active,weighted pull-up standard
+murph-sub50,Murph sub 50 min,,,,time,3000,<=,,active,workout benchmark (seconds)
+helen-sub10,Helen sub 10 min w/45 KB,,,,time,600,<=,,active,workout benchmark (seconds)

@@ -1,0 +1,46 @@
+workout_id,seq,exercise_id,raw_movement,reps,load_lb,distance_m,cals,unit,notes
+murph,1,run,Run,,,1609,,m,1 mile
+murph,2,pullups,Pullups,100,,,,reps,partition 20x5
+murph,3,pushups,Pushups,200,,,,reps,partition 20x10
+murph,4,air-squats,Air Squats,300,,,,reps,partition 20x15
+murph,5,run,Run,,,1609,,m,1 mile
+murph-mod-vest-walk,1,walk,Walk,,,,,m,weighted vest
+murph-mod-vest-walk,2,pullups,Pullups,,,,,reps,several rounds
+murph-mod-vest-walk,3,pushups,Pushups,,,,,reps,
+murph-mod-vest-walk,4,air-squats,Air Squats,,,,,reps,
+murph-mod-vest-walk,5,walk,Walk,,,,,m,weighted vest
+helen,1,run,Run,,,400,,m,
+helen,2,kb-swing,KB Swing,21,53,,,reps,@53
+helen,3,pullups,Pullups,12,,,,reps,
+wod-a,1,bike,Bike,,,,30,cal,
+wod-a,2,kb-swing,KB Swing,20,45,,,reps,@45-60
+wod-b,1,treadmill-run,Treadmill Run,,,400,,m,
+wod-b,2,pullups,Pullups,10,,,,reps,
+wod-b,3,pushups,Pushups,20,,,,reps,
+wod-b,4,air-squats,Air Squats,30,,,,reps,
+wod-c,1,bike,Bike,,,,30,cal,
+wod-c,2,box-jump,Box Jump,5,,,,reps,
+wod-c,3,pullups,Pullups,10,,,,reps,
+wod-c,4,kb-swing,KB Swing,20,,,,reps,
+wod-c,5,pushups,Pushups,30,,,,reps,
+wod-d,1,pullups,Pullups,5,,,,reps,
+wod-d,2,pushups,Pushups,10,,,,reps,
+wod-d,3,air-squats,Air Squats,15,,,,reps,
+wod-e,1,,Trap Bar Jump Shrug,5,185,,,reps,@185
+wod-e,2,,Push Press,5,,,,reps,
+wod-e,3,pullups,Pullups,5,,,,reps,
+wod-e,4,,SA KB Swing,20,,,,reps,
+wod-f,1,,KB Snatch,20,45,,,reps,@45
+wod-f,2,pullups,Pullups,10,,,,reps,
+wod-g,1,run,Run,,,400,,m,
+wod-g,2,,Push Press,20,,,,reps,
+wod-g,3,run,Run,,,400,,m,
+wod-g,4,pullups,Pullups,30,,,,reps,
+wod-g,5,run,Run,,,400,,m,
+wod-g,6,pushups,Pushups,40,,,,reps,
+wod-g,7,run,Run,,,400,,m,
+wod-g,8,air-squats,Air Squats,50,,,,reps,
+wod-h,1,pullups,Pullups,30,,,,reps,
+wod-h,2,,KB Snatch,40,45,,,reps,@45
+wod-h,3,pushups,Pushups,50,,,,reps,
+wod-h,4,air-squats,Air Squats,60,,,,reps,
